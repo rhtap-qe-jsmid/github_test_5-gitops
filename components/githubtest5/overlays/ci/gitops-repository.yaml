@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: githubtest5-gitops-repository
+spec:
+  url: https://github.com/rhtap-qe-jsmid/github_test_5-gitops
